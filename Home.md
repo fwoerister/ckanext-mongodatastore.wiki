@@ -1,1 +1,1 @@
-Welcome to the MongoDataStore Wiki! Here you will find a description of the architecture and how the RDA Recommendations were considered in this DataStore implementation.
+Welcome to the MongoDataStore Wiki! If you are new to this plugin the Tutorial is a good point to start. It provides a short walkthrough, that covers most features of this plugin. Furthermore there are pages covering the architecture, REST interfaces and CLI commands as well.
