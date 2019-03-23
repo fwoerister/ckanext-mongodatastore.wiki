@@ -1,1 +1,1 @@
-TODO: Add architecture diagram
+![](https://raw.githubusercontent.com/fwoerister/ckanext-mongodatastore/master/images/Architecture.png)
