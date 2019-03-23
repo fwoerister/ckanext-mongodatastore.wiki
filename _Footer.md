@@ -1,1 +1,1 @@
-Florian wörister | e1126205[at]student.tuwien.ac.at | TU Wien
+**Florian Wörister, BSc** | **e1126205[at]student.tuwien.ac.at** | **TU Wien**
