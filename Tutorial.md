@@ -1,15 +1,15 @@
-# Adding Data to the Datastore via the *datapusher* extension
+## Adding Data to the Datastore via the *datapusher* extension
 
 *TODO*
 
-# Adding a new Database Resource
+## Adding a new Database Resource
 
 *TODO*
 
-# Quering the Datastore
+## Quering the Datastore
 
 *TODO*
 
-# Resolve a PID
+## Resolve a PID
 
 *TODO*
