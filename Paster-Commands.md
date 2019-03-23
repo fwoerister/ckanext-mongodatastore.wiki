@@ -2,13 +2,13 @@ The plugin also comes with two paster commands that can be executed via the CLI.
 
 **create_schema**
 
-`paster --plugin=ckanext-mongodatastore create_schema -c [PATH TO YOUR CONFIG]`
+`paster --plugin=ckanext-mongodatastore querystore create_schema -c [PATH TO YOUR CONFIG]`
 
 This command generates the table, that is used for storing query metadata (timestamp, query hash, result hash, etc.)
 
 **check_integrity**
 
-`paster --plugin=ckanext-mongodatastore check_integrity -c [PATH TO YOUR CONFIG]`
+`paster --plugin=ckanext-mongodatastore querystore check_integrity -c [PATH TO YOUR CONFIG]`
 
 This command reexecutes every query, that is stored in the querystore and checks if the stored hash values still match the retrieved results from the MongoDB
 
