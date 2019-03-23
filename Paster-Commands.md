@@ -6,9 +6,9 @@ The plugin also comes with two paster commands the can be executed via the CLI.
 
 This command generates the table, that is used for storing query metadata (timestamp, query hash, result hash, etc.)
 
-**validate_querystore**
+**check_integrity**
 
-`paster --plugin=ckanext-mongodatastore validate_querystore -c [PATH TO YOUR CONFIG]`
+`paster --plugin=ckanext-mongodatastore check_integrity -c [PATH TO YOUR CONFIG]`
 
 This command reexecutes every query, that is stored in the querystore and checks if the stored hash values still match the retrieved results from the MongoDB
 
