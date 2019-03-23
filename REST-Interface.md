@@ -1,1 +1,10 @@
-TODO: add REST interface specification of new services
+For the CRUD operations on the MongoDatastore, the Datastore API remaind unchanged. For more information about the Datastore API, checkout the [CKAN documentation](https://docs.ckan.org/en/latest/maintaining/datastore.html#the-datastore-api).
+
+This plugin only extends the REST API by one operation:
+
+**querystore_resolve**
+
+it takes 3 parameters:
+* pid
+* offset
+* limit
