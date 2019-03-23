@@ -1,4 +1,4 @@
-The plugin also comes with two paster commands the can be executed via the CLI. All you need to do is to activate your CKAN's virtual environment.
+The plugin also comes with two paster commands that can be executed via the CLI. All you need to do is to activate your CKAN's virtual environment.
 
 **create_schema**
 
