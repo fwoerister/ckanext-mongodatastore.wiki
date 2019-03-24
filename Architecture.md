@@ -4,7 +4,7 @@ The following diagram gives an overview of the architecture. The plugin is organ
 
 ![](https://raw.githubusercontent.com/fwoerister/ckanext-mongodatastore/master/images/Architecture.png)
 
-The lowest (orange) layers **MongoDB Controller** and **QueryStore Controller** can be seen as database access controllers. Both controller handle the communication with the database instances.
+The lowest (orange) layer (**MongoDB Controller** and **QueryStore Controller**) can be seen as a database access layer. Both controller handle the communication with the database instances.
 
 The **IDatastoreBackend implementation** (green) handles the Datastore API request and transforms them if needed.
 
