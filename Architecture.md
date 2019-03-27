@@ -10,4 +10,4 @@ The **IDatastoreBackend implementation** (green) handles the Datastore API reque
 
 The Datastore API provided by the datastore extension does not provide a method for restoring historic queries, therefore the API had to be extended by a *querystore_resolve* action.
 
-The extension provides a UI for resolving queries as well. For this two UI controller are needed, that render the respective Jinja template
+The extension provides a UI for resolving queries as well. For this, two UI controller are needed, that render the respective Jinja template
